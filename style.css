@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap');
+
+html{
+    scroll-behavior: smooth;
+}
+body {
+  font-family: 'Open Sans', sans-serif;
+  color: black;
+  line-height: 1.5;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  padding: 16px 2%;
+  border-bottom: 1px solid white;
+  background: white;
+}
+
+header img {
+  height: 50px;
+}
+
+header ul{
+  margin-left: 550px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 15;
+  color: #555;
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: #000;
+}
+
+h1, h2, h4, h5 {
+  font-family: 'Montserrat', sans-serif;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: black;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: 400;
+}
+
+h4 {
+  font-size: 16px;
+  text-transform: uppercase;
+  color: grey;
+}
+
+h5 {
+  font-size: 14px;
+  font-weight: 300;
+  color: grey;
+}
+
+section {
+  padding: 65px 0;
+}
+
+#home {
+  text-align: center;
+  background: #f8f8f8;
+  padding: 96px 2%;
+}
+
+#home p {
+  max-width: 700px;
+  margin: 25px auto 0;
+  text-align: justify;
+}
+
+#portofolio ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  padding: 0;
+}
+
+#portofolio img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+  transition: transform 0.3s ease;
+}
+
+#portofolio img:hover {
+  transform: scale(1.05);
+}
+
+#portofolio li{
+  display: inline;
+}
+
+#portofolio ul{
+  margin-left: 50px;
+}
+
